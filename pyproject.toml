@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "grok-cli"
+version = "0.1.0"
+description = "A CLI tool for interacting with Grok models via xAI API"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+openai = "^1.42.0"
+typer = "^0.12.5"
+rich = "^13.8.0"
+python-dotenv = "^1.0.1"
+
+[tool.poetry.scripts]
+grok-cli = "grok_cli.main:app"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
